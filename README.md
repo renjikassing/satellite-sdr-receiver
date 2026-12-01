@@ -53,5 +53,6 @@ My system observed a signal consistent with an ORBCOMM passover at 137.8 MHz, as
 </p>
 
 ## Future Improvements
-1. Test the antenna in a less RF-dense environment to determine if interference limited signal detection. The system was operated in Manhattan, which presents significant RF interference relative to less urban locations.
-2. Increase the antenna's height and distance from nearby metal objects. The primary testing location contained metal railings, furniture, and reinforced concrete that may have altered the antenna's impedance and radiation pattern.
+1. Shorten the connection between the rods and central coax connector: VNA testing revealed the antenna's impedance at 137 MHz to be incorrect, consistent with a quarter-wavelength difference equal to the length of the stranded connectors.
+2. Test the antenna in a less RF-dense environment to determine if interference limited signal detection. The system was operated in Manhattan, which presents significant RF interference relative to less urban locations.
+3. Increase the antenna's height and distance from nearby metal objects. The primary testing location contained metal railings, furniture, and reinforced concrete that may have altered the antenna's impedance and radiation pattern.
